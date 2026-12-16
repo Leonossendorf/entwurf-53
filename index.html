@@ -11,8 +11,8 @@
 <link rel="preload" href="/fonts/bitter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/publicsans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/style.css?v=20261216-145354">
-<script>(function(){try{var e=document.documentElement,s=localStorage;if(s.getItem("lk-gross")==="1")e.classList.add("gross");if(s.getItem("lk-kontrast")==="1")e.classList.add("kontrast");if(s.getItem("lk-ruhig")==="1")e.classList.add("ruhig")}catch(x){}})();window.STAND="20261216-145354";</script>
+<link rel="stylesheet" href="/css/style.css?v=20261216-151954">
+<script>(function(){try{var e=document.documentElement,s=localStorage;if(s.getItem("lk-gross")==="1")e.classList.add("gross");if(s.getItem("lk-kontrast")==="1")e.classList.add("kontrast");if(s.getItem("lk-ruhig")==="1")e.classList.add("ruhig")}catch(x){}})();window.STAND="20261216-151954";</script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
@@ -37,7 +37,7 @@
 </header>
 
 <main id="inhalt">
-<div class="durchsage" role="note"><div class="innen"><b>Aus der Praxis</b><span>Zurzeit leider keine Aufnahme neuer Patienten.</span><a href="#neu">Mehr dazu</a></div></div>
+<a class="durchsage" href="#aktuell"><span class="innen"><b class="chip">Beispiel</b><span><strong>Zwischen den Jahren geschlossen.</strong> Rezepte bitte bis 22.12. bestellen.</span><span class="mehr">Mehr <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
 
 <section class="auftakt" aria-labelledby="h-start">
   <figure class="auftakt-bild">
@@ -50,56 +50,79 @@
     <h1 id="h-start"><span>Hausarztpraxis Dr. Leschnik</span> <span>in Neuenhaus</span></h1>
     <p class="frage">Was können wir für Sie tun?</p>
     <ul class="anliegen">
-      <li class="erstes"><a href="#rezept"><span>„Ich brauche ein Rezept oder eine Überweisung.“</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#termin"><span>„Ich brauche einen Termin.“</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#frage"><span>„Ich habe eine Frage.“</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#neu"><span>„Ich bin neu hier.“</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#weg"><span>„Wo finde ich Sie?“</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="erstes"><a href="#rezept"><span>Rezept oder Überweisung</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#termin"><span>Termin</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#frage"><span>Frage an die Praxis</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#neu"><span>Neu bei uns</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#weg"><span>Anfahrt und Sprechzeiten</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
     </ul>
-    <p class="anruf">Lieber am Telefon? <a href="tel:+495941359">05941 359</a>. Das Telefon bleibt.</p>
+    <p class="anruf">Lieber am Telefon? <a href="tel:+495941359">05941 359</a></p>
+  </div>
+</section>
+
+<section class="aktuell" id="aktuell" aria-labelledby="h-aktuell">
+  <div class="innen">
+    <div class="durchsagekarte bewegt">
+      <p class="chip">Beispiel für eine Durchsage</p>
+      <h2 id="h-aktuell">Weihnachten und Neujahr</h2>
+      <dl>
+        <div><dt>Geschlossen</dt><dd>Do 24.12. bis Fr 01.01.</dd></div>
+        <div><dt>Wieder da</dt><dd>Mo 04.01., ab 8 Uhr</dd></div>
+        <div><dt>Rezepte</dt><dd>bitte bis Di 22.12. bestellen, am besten über <a href="/rezepte/">PatMed</a></dd></div>
+        <div><dt>Vertretung</dt><dd>Praxis Dr. Muster, Hauptstraße 1, Neuenhaus</dd></div>
+        <div><dt>Notdienst</dt><dd>Bereitschaftsdienst <a href="tel:116117">116 117</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="vorteile" aria-labelledby="h-vorteile">
+  <div class="innen">
+    <h2 id="h-vorteile" class="nurvorlesen">Für alle gemacht</h2>
+    <div class="vorteil-raster">
+      <a class="vorteil bewegt" href="/rezepte/">
+        <span class="vorteil-zahl" aria-hidden="true">1 · 2 · 3</span>
+        <h3>Jeder Weg Schritt für Schritt</h3>
+        <p>PatMed, Online-Termin, erster Besuch: mit Bildern erklärt, für jeden Fall.</p>
+        <span class="vorteil-los">Anleitung ansehen <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <button class="vorteil bewegt" type="button" data-oeffne-hilfen>
+        <span class="vorteil-zahl" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4.6" r="2.1"/><path d="M20 8.2a1 1 0 0 0-1.2-.8c-2.2.5-4.5.8-6.8.8s-4.600-.3-6.800-.8a1 1 0 1 0-.4 2c1.500.3 3 .6 4.500.7v3.300l-1.800 6.400a1 1 0 0 0 1.900.6l1.700-5.400h1.800l1.700 5.400a1 1 0 0 0 1.900-.6l-1.800-6.400v-3.300c1.500-.1 3-.4 4.500-.7a1 1 0 0 0 .8-1.200z"/></svg></span>
+        <h3>Gut lesbar für jeden</h3>
+        <p>Große Schrift und mehr Kontrast mit einem Tipp. Das Telefon steht überall.</p>
+        <span class="vorteil-los">Schrift größer stellen <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </button>
+    </div>
   </div>
 </section>
 
 <section class="abschnitt" id="rezept" aria-labelledby="h-rezept">
   <div class="innen">
     <header class="wort bewegt">
-      <h2 id="h-rezept">„Ich brauche ein Rezept oder eine Überweisung.“</h2>
-      <p class="antwort">Am einfachsten bestellen Sie über PatMed, die App unserer Praxis. Telefon, Fax und der Bestellkasten im Flur bleiben.</p>
+      <h2 id="h-rezept">Rezept oder Überweisung</h2>
+      <p class="antwort">Am einfachsten mit PatMed, der App unserer Praxis.</p>
     </header>
-    <div class="rezept-raster">
-      <div class="patmed bewegt">
-        <div>
-          <h3>Mit PatMed bestellen</h3>
-          <p>Dauermedikamente direkt aus Ihrem Medikationsplan wählen. Ohne Anruf.</p>
-          <ol>
-            <li><div><b>Bogen holen</b><span>An der Anmeldung bekommen Sie Ihren persönlichen PatMed-Bogen mit QR-Code.</span></div></li>
-            <li><div><b>App laden, Code scannen</b><span>Die App PatMed gibt es kostenlos für iPhone und Android.</span></div></li>
-            <li><div><b>Bestellen</b><span>Medikament antippen, absenden. Wir bereiten das Rezept vor.</span></div></li>
-          </ol>
-          <a class="knopf" href="/rezepte/">Schritt für Schritt erklärt <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <figure>
-          <img src="/img/patmed-akte.jpg" width="560" height="969" loading="lazy" alt="Beispielansicht der App PatMed: Einträge aus der Akte, ganz oben ein Rezept.">
-          <figcaption>Beispielansicht</figcaption>
-        </figure>
+    <div class="patmed bewegt">
+      <div>
+        <ol>
+          <li><div><b>Bogen holen</b><span>An der Anmeldung, mit Ihrem QR-Code</span></div></li>
+          <li><div><b>App laden, Code scannen</b><span>Kostenlos für iPhone und Android</span></div></li>
+          <li><div><b>Medikament antippen</b><span>Wir bereiten das Rezept vor</span></div></li>
+        </ol>
+        <a class="knopf" href="/rezepte/">Schritt für Schritt erklärt <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <div class="bewegt">
-        <h3 class="h3">Ohne App geht es genauso</h3>
-        <ul class="wege">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><b><a href="tel:+495941359">05941 359</a></b><span>Sind alle Leitungen belegt, sprechen Sie auf den Anrufbeantworter. Wir rufen zurück.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7zM10 17.500h4"/></svg><b>Fax 05941 388</b><span>Ihr Anliegen oder Ihre Bestellung per Fax.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v12H4zM4 8l2-4h12l2 4M8 13h8"/></svg><b>Bestellkasten im Flur</b><span>Zettel einwerfen, ohne Warten an der Anmeldung.</span></li>
-        </ul>
-        <blockquote class="zitat">
-          <p>„Uns persönlich wäre es ein ganz großes Anliegen und eine große Hilfe, wenn Sie die Bestell- und Kommunikationsfunktionen von PatMed nutzen würden!“</p>
-          <footer>Dr. Jürgen Leschnik</footer>
-        </blockquote>
-      </div>
+      <figure>
+        <img src="/img/patmed-akte.jpg" width="560" height="969" loading="lazy" alt="Beispielansicht der App PatMed: Einträge aus der Akte, ganz oben ein Rezept.">
+        <figcaption>Beispielansicht</figcaption>
+      </figure>
     </div>
-    <div class="merke bewegt">
-      <div><b>Karte einmal im Quartal</b><p>Vor dem ersten Rezept im Quartal lesen wir Ihre Karte ein. Angehörige dürfen sie bringen.</p></div>
-      <div><b>E-Rezept</b><p>Kein Abholen nötig. Sie lösen es mit Ihrer Karte in der Apotheke ein.</p></div>
-      <div><b>Abholen</b><p>Überweisungen und Papierrezepte liegen an der Anmeldung.</p></div>
+    <div class="ohneapp bewegt">
+      <h3>Ohne App</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><a href="tel:+495941359">05941 359</a><small>Anrufbeantworter, wir rufen zurück</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7zM10 17.500h4"/></svg><span>Fax 05941 388</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v12H4zM4 8l2-4h12l2 4M8 13h8"/></svg><span>Bestellkasten im Flur</span></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -107,26 +130,25 @@
 <section class="abschnitt himmel" id="termin" aria-labelledby="h-termin">
   <div class="innen">
     <header class="wort bewegt">
-      <h2 id="h-termin">„Ich brauche einen Termin.“</h2>
+      <h2 id="h-termin">Termin</h2>
       <p class="antwort">Was Sie brauchen, entscheidet über die Tageszeit.</p>
     </header>
     <div class="tag">
       <div class="tagteil bewegt">
         <p class="uhr">Vormittags, 8 bis 12 Uhr</p>
         <h3>Kurze Arztgespräche und Akutes</h3>
-        <p>Erfahrungsgemäß ist die Wartezeit im Wartezimmer früh morgens kürzer.</p>
+        <p>Früh morgens ist die Wartezeit meist kürzer.</p>
       </div>
       <div class="tagteil nachm bewegt">
-        <p class="uhr">Nachmittags, Montag, Dienstag und Donnerstag</p>
+        <p class="uhr">Nachmittags, Mo, Di und Do</p>
         <h3>Vorsorge, DMP und längere Gespräche</h3>
-        <p>Dafür ist viel vorzubereiten. Diese Termine gibt es nur nach persönlicher Absprache.</p>
+        <p>Nur nach persönlicher Absprache.</p>
       </div>
     </div>
     <div class="terminwege bewegt">
       <a class="knopf gross" href="tel:+495941359"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> Anrufen: 05941 359</a>
       <div class="kalender">
-        <p class="zustand"><i></i>Online-Terminkalender: zurzeit geschlossen</p>
-        <p>Im Moment ist die Online-Buchung nicht freigeschaltet. Bitte rufen Sie an.</p>
+        <p class="zustand"><i></i>Online-Termin: zurzeit nicht freigeschaltet</p>
         <p><a href="/termine/">So funktioniert die Online-Buchung</a></p>
       </div>
     </div>
@@ -136,26 +158,18 @@
 <section class="abschnitt" id="frage" aria-labelledby="h-frage">
   <div class="innen">
     <header class="wort bewegt">
-      <h2 id="h-frage">„Ich habe eine Frage.“</h2>
-      <p class="antwort">Medizinisches gehört in die App oder ans Telefon. Organisatorisches können Sie uns schreiben.</p>
+      <h2 id="h-frage">Frage an die Praxis</h2>
     </header>
     <div class="zwei">
-      <div class="karte app bewegt">
-        <div>
-          <h3>Medizinische Frage an Dr. Leschnik</h3>
-          <p>Über PatMed schreiben Sie direkt an Dr. Leschnik. Wie WhatsApp, aber geschützt. Auch für Befunde und Fotos.</p>
-          <p><a href="/rezepte/">PatMed einrichten</a></p>
-        </div>
-        <figure>
-          <img src="/img/patmed-nachricht.jpg" width="560" height="969" loading="lazy" alt="Beispielansicht der App PatMed: Nachrichten zwischen Patient und Arzt mit einem Foto.">
-          <figcaption>Beispielansicht</figcaption>
-        </figure>
+      <div class="karte dunkel bewegt">
+        <h3>Medizinisches</h3>
+        <p>Direkt an Dr. Leschnik über PatMed. Wie WhatsApp, aber geschützt, auch für Befunde und Fotos.</p>
+        <p><a href="/rezepte/">PatMed einrichten</a></p>
       </div>
       <div class="karte bewegt">
-        <h3>Organisatorisches an die Anmeldung</h3>
-        <p>Hier oder per E-Mail an <a href="mailto:praxis@dr-leschnik.de">praxis@dr-leschnik.de</a>.</p>
-        <p class="schnell"><a href="/kontakt/?anliegen=absagen#nachricht">Termin absagen</a><a href="/kontakt/?anliegen=rueckruf#nachricht">Bitte um Rückruf</a><a href="/kontakt/?anliegen=bescheinigung#nachricht">Bescheinigung oder Unterlagen</a><a href="/kontakt/?anliegen=anderes#nachricht">Etwas anderes</a></p>
-        <p class="nicht"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.500v5.500M12 16.500v.01"/></svg><span>Bitte schicken Sie keine medizinischen Fragen und keine Befunde per E-Mail.</span></p>
+        <h3>Organisatorisches</h3>
+        <p class="schnell"><a href="/kontakt/?anliegen=absagen#nachricht">Termin absagen</a><a href="/kontakt/?anliegen=rueckruf#nachricht">Rückruf</a><a href="/kontakt/?anliegen=bescheinigung#nachricht">Bescheinigung</a><a href="/kontakt/?anliegen=anderes#nachricht">Etwas anderes</a></p>
+        <p class="leise">Oder per E-Mail an <a href="mailto:praxis@dr-leschnik.de">praxis@dr-leschnik.de</a>, bitte ohne Befunde.</p>
       </div>
     </div>
   </div>
@@ -164,21 +178,19 @@
 <section class="abschnitt see" id="neu" aria-labelledby="h-neu">
   <div class="innen">
     <header class="wort bewegt">
-      <h2 id="h-neu">„Ich bin neu hier.“</h2>
+      <h2 id="h-neu">Neu bei uns</h2>
     </header>
     <div class="stopp bewegt">
       <h3>Zurzeit können wir leider keine neuen Patienten aufnehmen.</h3>
-      <p>Jede Aufnahme braucht viel Zeit. Diese Zeit wollen wir uns für jeden nehmen. Sobald sich das ändert, steht es hier.</p>
-      <p>In dringenden Fällen hilft der ärztliche Bereitschaftsdienst unter <a href="tel:116117" style="color:#fff;font-weight:700">116 117</a>.</p>
+      <p>Sobald sich das ändert, steht es hier. Dringend? Bereitschaftsdienst <a href="tel:116117" style="color:#fff;font-weight:700">116 117</a>.</p>
     </div>
     <div class="erstbesuch">
       <div class="bewegt">
-        <h3 class="h3">Ihr erster Besuch bei uns</h3>
-        <p>Bitte bringen Sie mit:</p>
+        <h3 class="h3">Zum ersten Besuch bitte mitbringen</h3>
         <ol class="schritte">
-          <li><div><b>Ihre Versichertenkarte</b><span>Damit legen wir Sie in unserer Kartei an.</span></div></li>
-          <li><div><b>Ihren Medikamentenplan</b><span>Er hat oben einen Code, den wir einlesen. Mit einem „Piep“ ist Ihr Plan in unserer Kartei.</span></div></li>
-          <li><div><b>Was Sie zu Hause haben</b><span>Letzter Krankenhausbericht, letzte Blutwerte. Den Rest gern später.</span></div></li>
+          <li><div><b>Versichertenkarte</b><span>Damit legen wir Sie in unserer Kartei an.</span></div></li>
+          <li><div><b>Medikamentenplan</b><span>Wir lesen den Code ein, Piep, fertig.</span></div></li>
+          <li><div><b>Letzte Befunde</b><span>Krankenhausbericht, Blutwerte. Den Rest gern später.</span></div></li>
         </ol>
       </div>
       
@@ -205,7 +217,7 @@
 <section class="abschnitt" id="weg" aria-labelledby="h-weg">
   <div class="innen">
     <header class="wort bewegt">
-      <h2 id="h-weg">„Wo finde ich Sie?“</h2>
+      <h2 id="h-weg">Anfahrt und Sprechzeiten</h2>
       <p class="antwort">Im Ärztehaus an der Berliner Straße, gleich neben der Apotheke.</p>
     </header>
     <div class="wegraster">
@@ -213,24 +225,19 @@
         <figure class="hausbild" id="hausbild">
           <div class="bildfeld">
             <img src="/img/aerztehaus-eingang.jpg" width="1400" height="948" loading="lazy" alt="Eingang des Ärztehauses unter dem weißen Giebel, links daneben die Apotheke im Ärztehaus.">
-            <button class="punkt" type="button" style="left:56%;top:35%" aria-pressed="true" data-titel="Das Ärztehaus" data-text="Klinkerbau mit weißem Giebel und dem Schriftzug „Ärztehaus“. Daran erkennen Sie das Haus von der Straße aus."><i></i><span class="nurvorlesen">Das Ärztehaus zeigen</span></button>
-            <button class="punkt" type="button" style="left:64%;top:76%" aria-pressed="false" data-titel="Eingang" data-text="Die Tür unter dem Giebel. Hier geht es zur Hausarztpraxis Dr. Leschnik."><i></i><span class="nurvorlesen">Eingang zeigen</span></button>
-            <button class="punkt" type="button" style="left:22%;top:71%" aria-pressed="false" data-titel="Apotheke im Ärztehaus" data-text="Gleich links neben dem Eingang. Ihr Rezept lösen Sie auf dem Rückweg ein."><i></i><span class="nurvorlesen">Apotheke zeigen</span></button>
+            <button class="punkt" type="button" style="left:56%;top:35%" aria-pressed="true" data-titel="Das Ärztehaus" data-text="Klinker, weißer Giebel, Schriftzug Ärztehaus."><i></i><span class="nurvorlesen">Das Ärztehaus zeigen</span></button>
+            <button class="punkt" type="button" style="left:64%;top:76%" aria-pressed="false" data-titel="Eingang" data-text="Die Tür unter dem Giebel führt zu uns."><i></i><span class="nurvorlesen">Eingang zeigen</span></button>
+            <button class="punkt" type="button" style="left:22%;top:71%" aria-pressed="false" data-titel="Apotheke im Ärztehaus" data-text="Gleich links daneben, für das Rezept auf dem Rückweg."><i></i><span class="nurvorlesen">Apotheke zeigen</span></button>
           </div>
-          <figcaption aria-live="polite"><b>Das Ärztehaus</b><br>Klinkerbau mit weißem Giebel und dem Schriftzug „Ärztehaus“. Daran erkennen Sie das Haus von der Straße aus.</figcaption>
+          <figcaption aria-live="polite"><b>Das Ärztehaus</b><br>Klinker, weißer Giebel, Schriftzug Ärztehaus.</figcaption>
         </figure>
-      </div>
-      <div class="bewegt">
-        <p class="adresse"><b>Hausarztpraxis Dr. Leschnik</b><br>Im Ärztehaus, Berliner Straße 9<br>49828 Neuenhaus<br>Telefon <a href="tel:+495941359">05941 359</a></p>
-        <p><a class="knopf hell" href="https://www.google.com/maps/dir/?api=1&destination=Berliner+Stra%C3%9Fe+9%2C+49828+Neuenhaus" rel="noopener">Route planen <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
         <ul class="richtig">
-          <li><b>Früher bei Dr. Mengel?</b>Sie sind hier richtig: dieselben Räume, dieselbe Telefonnummer.</li>
-          <li><b>Früher in Veldhausen?</b>Dr. Leschnik praktiziert seit April 2024 ausschließlich hier im Ärztehaus.</li>
+          <li><b>Früher bei Dr. Mengel?</b>Gleiche Räume, gleiche Telefonnummer.</li>
+          <li><b>Früher in Veldhausen?</b>Dr. Leschnik ist seit April 2024 hier.</li>
         </ul>
       </div>
-    </div>
-    <div class="wegraster" style="margin-top:38px">
       <div class="bewegt">
+        
 <table class="zeiten" id="zeiten">
   <caption>Sprechzeiten</caption>
   <tr data-tag="1"><th scope="row">Montag</th><td><span>8 bis 12 Uhr</span><span>15 bis 17.30 Uhr</span></td></tr>
@@ -238,10 +245,9 @@
   <tr data-tag="3"><th scope="row">Mittwoch</th><td><span>8 bis 12 Uhr</span></td></tr>
   <tr data-tag="4"><th scope="row">Donnerstag</th><td><span>8 bis 12 Uhr</span><span>15 bis 17.30 Uhr</span></td></tr>
   <tr data-tag="5"><th scope="row">Freitag</th><td><span>8 bis 12 Uhr</span></td></tr>
-</table></div>
-      <div class="bewegt">
-        <h3 class="h3">Vormittags für alles Kurze</h3>
-        <p>Nachmittags sind Vorsorgen, DMP-Termine und längere Gespräche, jeweils nach Absprache.</p>
+</table>
+        <p class="adresse"><b>Berliner Straße 9, 49828 Neuenhaus</b><br>Telefon <a href="tel:+495941359">05941 359</a></p>
+        <p><a class="knopf hell" href="https://www.google.com/maps/dir/?api=1&destination=Berliner+Stra%C3%9Fe+9%2C+49828+Neuenhaus" rel="noopener">Route planen <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
         <p class="notfall"><b>Außerhalb der Sprechzeiten:</b> Ärztlicher Bereitschaftsdienst <a href="tel:116117">116 117</a>. Bei Lebensgefahr sofort <a href="tel:112">112</a>.</p>
       </div>
     </div>
@@ -251,8 +257,8 @@
 <section class="abschnitt himmel" id="leistungen" aria-labelledby="h-leistungen">
   <div class="innen">
     <header class="wort bewegt">
-      <h2 id="h-leistungen">„Was machen Sie alles?“</h2>
-      <p class="antwort">Wir bieten alle typischen Hausarztleistungen und vieles mehr. Tippen Sie an, was Sie interessiert.</p>
+      <h2 id="h-leistungen">Leistungen</h2>
+      <p class="antwort">Tippen Sie an, was Sie interessiert.</p>
     </header>
     <div class="bewegt"><div class="leistungen"><details name="leistung"><summary>Akuttermine</summary><div class="inhalt"><p>Für Beschwerden, die nicht warten können. Bitte rufen Sie uns an.</p></div></details><details name="leistung"><summary>Vorsorgen</summary><div class="inhalt"><p>Vorsorgeuntersuchungen, zum Beispiel der Gesundheits-Check-up. Dafür bereiten wir einiges vor.</p><p class="wann">Nachmittags, nach persönlicher Absprache</p></div></details><details name="leistung"><summary>DMP für KHK und Diabetes</summary><div class="inhalt"><p>Strukturierte Behandlungsprogramme für chronisch Kranke, mit regelmäßigen Kontrollterminen.</p><p class="wann">Nachmittags, nach persönlicher Absprache</p></div></details><details name="leistung"><summary>Hausbesuche</summary><div class="inhalt"><p>Für Patientinnen und Patienten, die nicht in die Praxis kommen können.</p></div></details><details name="leistung"><summary>Pflegeheimbesuche</summary><div class="inhalt"><p>Wir betreuen unsere Patientinnen und Patienten auch im Pflegeheim.</p></div></details><details name="leistung"><summary>Labor und Blutabnahme</summary><div class="inhalt"><p>Blutabnahmen und Laboruntersuchungen.</p></div></details><details name="leistung"><summary>Ultraschall von Bauch und Schilddrüse</summary><div class="inhalt"><p>Untersuchung der Bauchorgane und der Schilddrüse mit Ultraschall.</p></div></details><details name="leistung"><summary>EKG</summary><div class="inhalt"><p>Aufzeichnung der Herzströme.</p></div></details><details name="leistung"><summary>Langzeit-Blutdruckmessung</summary><div class="inhalt"><p>Ein Gerät misst Ihren Blutdruck über viele Stunden, auch nachts.</p></div></details><details name="leistung"><summary>Lungenfunktion</summary><div class="inhalt"><p>Messung, wie viel Luft Sie ein- und ausatmen und wie schnell.</p></div></details><details name="leistung"><summary>Videosprechstunde</summary><div class="inhalt"><p>Das Gespräch mit Dr. Leschnik am Bildschirm, wenn Sie dafür nicht in die Praxis kommen müssen. Bitte sprechen Sie uns an.</p></div></details><details name="leistung"><summary>E-Rezept und elektronische Krankschreibung</summary><div class="inhalt"><p>Rezepte und Krankschreibungen (eAU) stellen wir elektronisch aus. Das spart Ihnen Wege.</p></div></details></div></div>
   </div>
@@ -261,29 +267,24 @@
 <section class="abschnitt" id="praxis" aria-labelledby="h-praxis">
   <div class="innen">
     <header class="wort bewegt">
-      <h2 id="h-praxis">„Wer behandelt mich?“</h2>
+      <h2 id="h-praxis">Ihr Hausarzt</h2>
     </header>
     <div class="praxis">
       <div class="bewegt">
         <img class="logo-gross" src="/img/logo.png" width="640" height="427" loading="lazy" alt="Logo: Praxis Dr. Leschnik">
-        <p>Ein Arzt als fester Ansprechpartner. Dazu ein Team, das die Patienten in Neuenhaus und Umgebung seit Langem kennt.</p>
         <ul class="eckdaten">
           <li><b>Ihr Arzt</b><span>Dr. med. Jürgen Leschnik, Arzt für Allgemeinmedizin</span></li>
-          <li><b>Seit 2008</b><span>Hausarzt in Neuenhaus: über 15 Jahre in Veldhausen, seit April 2024 im Ärztehaus</span></li>
+          <li><b>Seit 2008</b><span>Hausarzt in Neuenhaus, seit April 2024 im Ärztehaus</span></li>
           <li><b>Für wen</b><span>Erwachsene jeden Alters und Jugendliche</span></li>
           <li><b>Wo</b><span>In der Praxis, im Pflegeheim und beim Hausbesuch</span></li>
         </ul>
       </div>
       <div class="versprechen bewegt">
         <blockquote class="zitat">
-          <p>„Wir legen großen Wert auf eine vertrauensvolle Arzt-Patienten-Beziehung.“</p>
-          <footer>Aus der Praxis</footer>
+          <p>„Sollten Sie das Neue nicht wünschen oder können, dürfen Sie selbstverständlich weiter auch anrufen!“</p>
+          <footer>Dr. Jürgen Leschnik</footer>
         </blockquote>
-        <blockquote class="zitat">
-          <p>„Die Bestell- und Kommunikationsmöglichkeit per Telefon wird weiter möglich sein. Sollten Sie das Neue nicht wünschen oder können, dürfen Sie selbstverständlich weiter auch anrufen!“</p>
-          <footer>Dr. Jürgen Leschnik an seine älteren Patienten</footer>
-        </blockquote>
-        <p><a href="/fragen/">Weitere Fragen und Antworten von Dr. Leschnik</a></p>
+        <p><a href="/fragen/">Häufige Fragen an Dr. Leschnik</a></p>
       </div>
     </div>
   </div>
@@ -329,13 +330,13 @@
         </ul>
       </div>
     </div>
-    <p class="entwurf">Entwurf von <a href="https://leonossendorf.de/praxis/">Leon Oßendorf</a>, kein offizieller Auftritt der Hausarztpraxis Dr. Leschnik. Texte, Logo und Hausfoto: Praxis Dr. Leschnik. App-Ansichten: T2med.</p>
+    <p class="entwurf">Entwurf von <a href="https://leonossendorf.de/praxis/">Leon Oßendorf</a>, kein offizieller Auftritt der Hausarztpraxis Dr. Leschnik.</p>
   </div>
 </footer>
 <nav class="leiste" aria-label="Schnellzugriff">
   <a class="knopf hell" href="tel:+495941359"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> Anrufen</a>
   <a class="knopf" href="/#rezept">Rezept bestellen</a>
 </nav>
-<script src="/js/main.js?v=20261216-145354" defer></script>
+<script src="/js/main.js?v=20261216-151954" defer></script>
 </body>
 </html>

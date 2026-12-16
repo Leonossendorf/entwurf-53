@@ -32,6 +32,13 @@
     if (hilfen && hilfen.classList.contains("offen") && !e.target.closest("#hilfen") && !e.target.closest("#hilfeknopf")) zu(hk, hilfen);
     if (menue && menue.classList.contains("offen") && !e.target.closest("#menue") && !e.target.closest("#menueknopf")) zu(mk, menue);
   });
+  $$("[data-oeffne-hilfen]").forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.stopPropagation(); zu(mk, menue); auf(hk, hilfen);
+      var s = $(".schalter", hilfen); if (s) s.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: html.classList.contains("ruhig") ? "auto" : "smooth" });
+    });
+  });
   $$(".schalter").forEach(function (s) {
     var name = s.getAttribute("data-schalter");
     function zeig() { var an = html.classList.contains(name); s.setAttribute("aria-pressed", an ? "true" : "false"); $("em", s).textContent = an ? "an" : "aus"; }
